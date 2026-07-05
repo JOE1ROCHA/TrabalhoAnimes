@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "funcoes_anime.h": "c",
+        "stdio.h": "c",
+        "generos.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve"
+}

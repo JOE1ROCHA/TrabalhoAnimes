@@ -1,0 +1,16 @@
+32 15
+0;Acao;
+15;Artes Marciais;
+2;Esportes;
+3;Fantasia;
+4;Ficcao;
+5;Horror;
+6;Josei;
+7;Kodomo;
+8;Maho shojo;
+9;Mecha;
+10;Romance;
+11;Seinen;
+12;Shojo;
+13;Shonen;
+14;Slice of Life;

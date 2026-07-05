@@ -1,0 +1,12 @@
+18 11
+2;Cavaleiros do Zodiaco;Shonen;1986;114;caveleiros protejem atena, mas ela so agradece ao seya ;8.00;
+8;Code break;Ficcao;2006;13;garoto psicopata gotico com poder de fogo azul ;7.00;
+6;Dandandan;Shonen;2024;13;garoto perde as bolas e quer de volta;8.00;
+0;Dragon Ball;Shonen;1986;153;goku e bulma em busca das bolas do dragao;8.00;
+1;Dragon Ball Z;Artes Marciais;1989;251;goku e bulma cresceram ;8.00;
+9;Dragon Quest ;Fantasia;2020;64;remake de Dragon Quest;9.00;
+7;Kaiju n:8;Shonen;2024;12;homem vira kaiju por acidente ;8.00;
+5;Naruto;Shonen;1997;230;garoto com demonio na barriga quer ser prefeito;8.00;
+3;One Piece;Shonen;1997;1299;garoto de borracha quer ser o presidente do crime;8.00;
+4;Pokemon;Fantasia;1997;247;animais com poderes brigam em rinha ;8.00;
+10;vitoria;Acao;2003;23;jioj;8.00;

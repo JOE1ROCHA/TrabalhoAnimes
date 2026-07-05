@@ -1,0 +1,59 @@
+======================= RELATORIO COMPLETO GENERO ============================
+
+Total de animes cadastrados: 9
+
+Genero: Acao
+  Nenhum anime cadastrado.
+
+Genero: Artes Marciais
+  Quantidade de animes: 1
+  Percentual do total: 11.11%
+  Media de episodios: 251.00
+  Media de nota: 8.00
+
+Genero: Esportes
+  Nenhum anime cadastrado.
+
+Genero: Fantasia
+  Quantidade de animes: 2
+  Percentual do total: 22.22%
+  Media de episodios: 155.50
+  Media de nota: 8.50
+
+Genero: Ficcao
+  Nenhum anime cadastrado.
+
+Genero: Horror
+  Nenhum anime cadastrado.
+
+Genero: Josei
+  Nenhum anime cadastrado.
+
+Genero: Kodomo
+  Nenhum anime cadastrado.
+
+Genero: Maho shojo
+  Nenhum anime cadastrado.
+
+Genero: Mecha
+  Nenhum anime cadastrado.
+
+Genero: Romance
+  Nenhum anime cadastrado.
+
+Genero: Seinen
+  Nenhum anime cadastrado.
+
+Genero: Shojo
+  Nenhum anime cadastrado.
+
+Genero: Shonen
+  Quantidade de animes: 6
+  Percentual do total: 66.67%
+  Media de episodios: 303.50
+  Media de nota: 8.00
+
+Genero: Slice of Life
+  Nenhum anime cadastrado.
+
+========================================================

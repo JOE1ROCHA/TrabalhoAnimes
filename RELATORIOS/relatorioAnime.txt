@@ -1,0 +1,36 @@
+======================= RELATORIO COMPLETO ============================
+
+Total de animes cadastrados: 9
+
+Anime com maior numero de episodios:
+  One Piece - 1299 episodios
+
+Anime mais antigo:
+  Cavaleiros do Zodiaco - Ano 1986
+
+Anime com maior nota:
+  Dragon Quest  - Nota 9.00
+
+Anime com menor nota:
+  Cavaleiros do Zodiaco - Nota 8.00
+
+Quantidade de animes por genero:
+  Acao: 0
+  Artes Marciais: 1
+  Esportes: 0
+  Fantasia: 2
+  Ficcao: 0
+  Horror: 0
+  Josei: 0
+  Kodomo: 0
+  Maho shojo: 0
+  Mecha: 0
+  Romance: 0
+  Seinen: 0
+  Shojo: 0
+  Shonen: 6
+  Slice of Life: 0
+
+Genero com maior quantidade de animes: Shonen (6 animes)
+
+=================================== FIM DO RELATORIO===============================
